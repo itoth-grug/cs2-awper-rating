@@ -4,6 +4,8 @@ parsed/
 data/
 data_*/
 probes/
+work/
+results/
 *.dem
 *.rar
 *.zip
