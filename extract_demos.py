@@ -1,4 +1,4 @@
-s"""
+"""
 extract_demos.py
 Moves new CS2 demo files (.dem) from every .rar in your Downloads folder into
 the research folder's 'demos' subfolder, checking archives BEFORE extracting.
@@ -27,7 +27,8 @@ import tempfile
 import zlib
 
 DOWNLOADS = os.path.join(os.path.expanduser("~"), "Downloads")
-DESTINATION = os.path.join(os.path.dirname(os.path.abspath(__file__)), "demos")PROCESSED_LOG = os.path.join(DESTINATION, "_processed_archives.json")
+DESTINATION = os.path.join(os.path.dirname(os.path.abspath(__file__)), "demos")
+PROCESSED_LOG = os.path.join(DESTINATION, "_processed_archives.json")
 CRC_INDEX = os.path.join(DESTINATION, "_crc_index.json")
 
 SEVEN_ZIP = next((p for p in (r"C:\Program Files\7-Zip\7z.exe", r"C:\Program Files (x86)\7-Zip\7z.exe")
