@@ -1,0 +1,16 @@
+# Raw and derived data: never commit (large, and third-party content)
+demos/
+parsed/
+data/
+data_*/
+probes/
+*.dem
+*.rar
+*.zip
+*.json
+*.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
